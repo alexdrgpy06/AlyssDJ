@@ -142,6 +142,7 @@ async function app() {
 
 tests.ui = async () => {
   const { panel, badge } = await (uiCache ||= app());
+  console.error('PANEL_DIAG', JSON.stringify(panel.closed), JSON.stringify(panel.open1), JSON.stringify(panel.open2));
   // REQ-5: plegado el bloque de ajustes no se ve nada; abierto, solo perfil, duración y efectos; lo demás, en «Avanzado»
   assert.ok(panel.closed.simple.every((v) => !v) && panel.closed.adv.every((v) => !v), `con los ajustes plegados no se ve ninguno: ${JSON.stringify(panel.closed)}`);
   assert.deepStrictEqual(panel.open1.simple, [true, true, true], 'perfil, duración y efectos a la vista');

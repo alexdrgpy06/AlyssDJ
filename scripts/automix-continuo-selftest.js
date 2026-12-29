@@ -24,9 +24,9 @@ module.exports = (win) => {
         const ids = ['#amv-profile', '#amv-len', '#amv-fx'];
         const adv = ['#amv-style', '#amv-exit', '#amv-tempo', '#amv-order', '#amv-pop', '#amv-local', '#amv-endless'];
         const closed = { simple: ids.map(vis), adv: adv.map(vis) };
-        q('#am-more').open = true; await new Promise((r) => setTimeout(r, 200));
+        q('#am-more').open = true; await new Promise((r) => setTimeout(r, 800));
         const open1 = { simple: ids.map(vis), adv: adv.map(vis), advOpen: q('#am-adv').open };
-        q('#am-adv').open = true; await new Promise((r) => setTimeout(r, 200));
+        q('#am-adv').open = true; await new Promise((r) => setTimeout(r, 800));
         const open2 = { adv: adv.map(vis) };
         return { closed, open1, open2, profiles: [...document.querySelectorAll('#amv-profile button')].map((b) => b.dataset.v), badgeHidden: q('#amv-entry-safe').hidden };`);
       // la tarjeta SIGUE muestra «punto seguro» cuando la entrada es de ese tipo
